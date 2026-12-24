@@ -1,0 +1,21 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local settings, including the database password
+.env
+.env.*
+!.env.example
+
+# Browser test output
+test-results/
+playwright-report/
+
+# Agent files, planning notes and design rules, kept on this computer only
+/.claude/
+/.scratch/
+/design-system/
+/AGENTS.md
+/CLAUDE.md
+/GLOSSARY.md
